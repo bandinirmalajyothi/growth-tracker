@@ -22,22 +22,47 @@ src/
     └── Modal.jsx         # Add/edit goal modal component
 ```
 
-## Development Setup
+## Local Setup
 
-1. Install dependencies:
+### Prerequisites
+
+- **Node.js** (v16 or higher) — [Download](https://nodejs.org/)
+- **npm** (comes with Node.js)
+- **Git** (for version control) — [Download](https://git-scm.com/)
+
+### Installation & Running Locally
+
+1. **Clone or navigate to the project:**
+```bash
+cd growth-tracker
+```
+
+2. **Install dependencies:**
 ```bash
 npm install
 ```
 
-2. Start the development server:
+3. **Start the development server:**
 ```bash
 npm run dev
 ```
 
-3. Build for production:
-```bash
-npm run build
-```
+4. **Open in your browser:**
+   - The terminal will show a local URL (typically `http://localhost:3000/`)
+   - Copy and paste it into your browser
+   - The app will open with hot reload enabled
+
+5. **Enter your name** when prompted to start using the tracker
+
+### Development Commands
+
+- **Start dev server:** `npm run dev`
+- **Build for production:** `npm run build`
+- **Preview production build:** `npm run preview`
+
+### Stop the Server
+
+Press `Ctrl+C` in the terminal where the dev server is running.
 
 ## Features
 
